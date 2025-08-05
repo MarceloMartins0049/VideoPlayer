@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f128c22f87b82f9accc3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "VideoPlayer",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "VideoPlayer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VideoPlayer-Debug-2d828cf3720f4c9e9070.json",
+					"name" : "VideoPlayer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "VideoPlayer_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VideoPlayer_autogen-Debug-bfbe86373f45bff0c9db.json",
+					"name" : "VideoPlayer_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "VideoPlayer_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VideoPlayer_autogen_timestamp_deps-Debug-66c02cd830004aa69db2.json",
+					"name" : "VideoPlayer_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/marcelo/.Projects/CPP/VideoPlayer/build/System_CMake-Debug",
+		"source" : "/home/marcelo/.Projects/CPP/VideoPlayer"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

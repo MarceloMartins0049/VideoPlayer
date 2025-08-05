@@ -1,0 +1,9 @@
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/VideoPlayer.dir
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/edit_cache.dir
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/rebuild_cache.dir
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/list_install_components.dir
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/install.dir
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/install/local.dir
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/install/strip.dir
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/VideoPlayer_autogen_timestamp_deps.dir
+/home/marcelo/.Projects/CPP/VideoPlayer/build/CMakeFiles/VideoPlayer_autogen.dir
